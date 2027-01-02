@@ -1,0 +1,15 @@
+{
+  "appId": "com.autoapk.signalstabilizerprogithub",
+  "appName": "신호 안정화기 Pro",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  },
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#0f172a",
+    "captureInput": false,
+    "webContentsDebuggingEnabled": false
+  }
+}
